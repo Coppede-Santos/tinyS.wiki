@@ -1,1 +1,1 @@
-Welcome to the tinyS wiki!
+Bienvenido a la wiki de `tinyS`.
