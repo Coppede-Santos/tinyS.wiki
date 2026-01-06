@@ -1,0 +1,1 @@
+1. Las expresiones unarias no pueden tener encadenado. Esto se debe a que todas las expresiones unarias tienen como valor de retorno Int, Double y Bool. Estos tipos son clases base que no poseen ni métodos ni atributos.
