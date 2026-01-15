@@ -1,1 +1,2 @@
 1. Las expresiones unarias no pueden tener encadenado. Esto se debe a que todas las expresiones unarias tienen como valor de retorno `Int`, `Double` y `Bool`. Estos tipos son clases base que no poseen ni métodos ni atributos.
+2. Se ha optado por no revisar si los métodos tienen sentencias de retorno cuando los métodos tienen un tipo de retorno. Sólo se revisa que, si se tiene una sentencia `ret expresión;`, la expresión debe coincidir con el tipo de retorno del método.
